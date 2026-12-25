@@ -42,6 +42,15 @@
 
 ---
 
+## 数据集与模型目录
+
+为方便课程验收，仓库根目录单独设置两个文件夹：
+
+- **[`数据集/`](https://github.com/qqq222-xx/handwriting-recognition/tree/main/数据集)**：五个子集的类别表 `classes.json`、验证集划分元数据 `val_meta.json`、每子集 500 张真实样本与预览图、全部 29 个数据集文件的 SHA-256 校验和，以及完整数据集的分卷下载/本地重建说明（见 [`数据集/README.md`](https://github.com/qqq222-xx/handwriting-recognition/blob/main/数据集/README.md)）。完整预处理数据约 2.59 GiB，受 GitHub 文件大小限制与 CASIA-HWDB 使用条款约束，不直接提交到 Git；可按说明通过 GitHub Releases 分卷或从公开原始数据重建获得。
+- **[`模型/`](https://github.com/qqq222-xx/handwriting-recognition/tree/main/模型)**：4 个训练好的生产检查点（`latin_cnn.pt`、`latin_cnn_cap8000.pt`、`chinese_cnn.pt`、`chinese_cnn_stroke2.pt`）、SHA-256 校验和、`requirements.txt` 与 [`README_运行环境与使用说明.md`](https://github.com/qqq222-xx/handwriting-recognition/blob/main/模型/README_运行环境与使用说明.md)（含运行环境配置、依赖安装与检查点加载示例）。
+
+---
+
 ## 快速开始
 
 ```bash

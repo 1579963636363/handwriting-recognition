@@ -1,0 +1,12 @@
+{
+  "task": "latin",
+  "source": "train",
+  "ratio": 0.03,
+  "seed": 20261119,
+  "n_total_train": 412897,
+  "n_val": 12388,
+  "n_train_remaining": 400509,
+  "n_classes": 62,
+  "method": "按类分层抽样，每类 max(1, round(ratio*n))，不放回",
+  "note": "验证集只用于选最优轮次与自优化权重；测试集只在最终评估时使用一次"
+}

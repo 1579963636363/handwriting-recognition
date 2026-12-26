@@ -44,7 +44,7 @@
 完整预处理数据按 7z/zip 分卷打包后发布在本仓库 Releases 页：
 
 - 标签：`dataset-v1`
-- 地址：https://github.com/qqq222-xx/handwriting-recognition/releases/tag/dataset-v1
+- 地址：https://github.com/1579963636363/handwriting-recognition/releases/tag/dataset-v1
 - 下载全部分卷并解压到 `手写识别训练集/dataset/`，使目录结构满足 `dataset/latin/`、`dataset/chinese/` 等。
 
 ### 4.2 从公开原始数据本地重建（推荐，不依赖 Release）

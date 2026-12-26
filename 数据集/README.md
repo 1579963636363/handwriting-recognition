@@ -39,13 +39,12 @@
 
 ## 4. 完整数据集获取方式
 
-### 4.1 GitHub Releases 分卷包（维护者上传后可用）
+### 4.1 GitHub Releases（当前未上传）
 
-完整预处理数据按 7z/zip 分卷打包后发布在本仓库 Releases 页：
+完整预处理数据约 2.6 GB，受原始数据集许可限制暂不随仓库分发，本仓库 Releases 页目前为空：
 
-- 标签：`dataset-v1`
-- 地址：https://github.com/1579963636363/handwriting-recognition/releases/tag/dataset-v1
-- 下载全部分卷并解压到 `手写识别训练集/dataset/`，使目录结构满足 `dataset/latin/`、`dataset/chinese/` 等。
+- Releases 页：https://github.com/1579963636363/handwriting-recognition/releases
+- 如需完整数据，请按 4.2 从公开原始数据本地重建。
 
 ### 4.2 从公开原始数据本地重建（推荐，不依赖 Release）
 
